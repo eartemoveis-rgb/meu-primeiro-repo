@@ -1,6 +1,6 @@
 # Meu Primeiro Repo
 
-Este é um repositório de prática para aprender a usar Git e GitHub.
+Bem-vindo! Este é um repositório de prática para aprender a usar Git e GitHub.
 
 ## O que é este projeto?
 
